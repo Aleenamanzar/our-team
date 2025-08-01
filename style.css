@@ -1,0 +1,236 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}  
+
+body{
+    font-family: 'Libertinus Sans';
+    background-color:  #F3F4F6;
+     
+}
+ .icons{
+    width: 100%;
+    height: auto;
+   display:flex;
+     flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    background-color:#47306B;
+    color: aliceblue;
+ }
+
+ .icons i{
+     font-size: 20px;
+    padding: 10px;
+    
+ }
+
+ .icons i:hover{
+    color: lightblue;
+    
+ }
+
+ #header{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(img.jpg);
+    background-position: center;
+    background-size: cover;
+    height:100vh;
+    text-align: center;
+    color: antiquewhite;
+    
+}
+
+ #header h1{
+    font-size: 100px;
+    padding-top: 120px;
+ }
+
+ #header  h4{
+    font-size: 50px;
+   
+ }
+
+ .card{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    margin: 30px;
+    
+ }
+
+ .card-items{
+     margin: 10px;
+    padding: 5px;
+     width: 350px;
+    height: auto;
+    margin: 20px;
+    text-align: center;
+    border: 2px solid #47306B;
+    border-radius: 10px;
+    background-color: #47306B;
+     box-shadow: 10px 10px 5px rgba(39, 39, 39, 0.6);
+     line-height: 30px;
+     color: #F3F4F6;
+ }
+
+ .card-items img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+
+ }
+
+ .card-items h3{
+    font-size: 25px;
+
+
+ }
+
+ .card-items h5{
+    font-size: 20px;
+ }
+
+ .card-items h6{
+    font-size: 15px;
+ }
+
+ .card-items:hover{
+     transform: scale(1.05);
+     background-color:#57476f;
+ }
+
+ .card-items i:hover{
+    color: lightblue;
+ }
+
+ /* Footer */
+footer {
+  background-color: #47306B;
+  color: white;
+  text-align: center;
+  padding: 2rem 1rem;
+  position: relative;
+}
+footer a {
+  color: #ffd700;
+  text-decoration: none;
+}
+
+/* Scroll-to-top Button */
+#topBtn {
+  display: none;
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: gainsboro;
+  color: black;
+  border: none;
+  border-radius: 50%;
+  padding: 0.7rem 1rem;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+/* Existing CSS stays above */
+
+/* ===== Responsive Styles ===== */
+
+/* For screens 768px and below */
+@media (max-width: 768px) {
+  #header h1 {
+    font-size: 60px;
+    padding-top: 80px;
+  }
+  #header h4 {
+    font-size: 30px;
+  }
+  .card-items {
+    width: 250px;
+  }
+  .card {
+    justify-content: center;
+  }
+}
+
+/* For screens 480px and below */
+@media (max-width: 480px) {
+  #header h1 {
+    font-size: 40px;
+    padding-top: 60px;
+  }
+  #header h4 {
+    font-size: 22px;
+  }
+  .card {
+    flex-direction: column;
+    align-items: center;
+  
+  }
+  
+  .card-items {
+    width: 90%;
+    margin: 10px auto;
+  }
+  .card-items img {
+    width: 80px;
+    height: 80px;
+  }
+  
+}
+
+/* For very small screens 300px and below */
+@media (max-width: 300px) {
+  #header {
+    height: auto;
+    padding: 20px 0;
+  }
+  #header h1 {
+    font-size: 28px;
+    padding-top: 20px;
+  }
+  #header h4 {
+    font-size: 16px;
+  }
+  .icons i {
+    font-size: 16px;
+    padding: 6px;
+  }
+  .card-items {
+    width: 95%;
+    padding: 8px;
+    font-size: 14px;
+  }
+  .card-items img {
+    width: 60px;
+    height: 60px;
+  }
+  .card-items h3 {
+    font-size: 18px;
+  }
+  .card-items h5 {
+    font-size: 14px;
+  }
+  .card-items h6 {
+    font-size: 12px;
+    line-height: 18px;
+  }
+  footer {
+    padding: 1rem 0.5rem;
+    font-size: 12px;
+  }
+  #topBtn {
+    padding: 0.5rem 0.7rem;
+    font-size: 0.8rem;
+    bottom: 20px;
+    right: 20px;
+  }
+   .card {
+    flex-direction: column;
+    align-items: center;
+  }
+  .card-items {
+    width: 95%;
+    margin: 8px auto;
+  }
+}
